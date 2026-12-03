@@ -9,7 +9,6 @@
 <p align="left">📚 I’m currently learning Next.js and Node.js and MonoDB to expand my expertise in modern frontend and Backend frameworks 🚀<br>❤️ I love writing code and creating impressive web applications.<br>🌦️ Fun Fact 🤔<br>I built a Weather App... but forgot to define the API key! So now, it predicts "Error 404" weather every time. 😅</p>
 
 ### 
-
 <br clear="both">
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
