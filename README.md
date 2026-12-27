@@ -59,7 +59,7 @@
 <img src="https://ghstats.dev/api/card?username=nakulkumar99&show_ring=false&border_radius=2&hide=issues%2Cstreak%2Cweek%2Cavg%2Cgrade" alt="GitHub Stats Card" />
  <br>
  <br>
-<img src="https://ghstats.dev/api/langs?username=nakulkumar99&border_radius=2" alt="Top Languages" />
+<img src="https://raw.githubusercontent.com/nakulkumar99/nakulkumar99/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=chartreuse-dark&hide_border=false&order=2" height="150" alt="languages graph"  />
   <br>
   <br>
   <img src="https://streak-stats.demolab.com?user=nakulkumar99&locale=en&mode=daily&theme=chartreuse-dark&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
