@@ -22,7 +22,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-                   options: username=nakulkumar99&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=chartreuse-dark&hide_border=false&locale=en
+          options: username=nakulkumar99&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=chartreuse-dark&hide_border=false&locale=en
           path: dist/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
