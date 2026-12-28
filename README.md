@@ -52,9 +52,9 @@
 <hr/>
  
 ###
-<div align="center">
+
 ![Top Languages](https://readme-stats-github.pages.dev/api/top-langs?username=nakulkumar99&theme=shadow)
-</div>
+
 <br clear="both">
 <div align="center">
  <!-- <img src="https://raw.githubusercontent.com/nakulkumar99/nakulkumar99/stats-output/stats.svg" height="150" alt="GitHub stats" /> -->
