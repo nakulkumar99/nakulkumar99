@@ -56,7 +56,7 @@
 <p align="center">
   <br />
   <img
-    src="https://readme-stats-github.pages.dev/api/top-langs?username=nakulkumar99&theme=shadow"
+    src="https://readme-stats-github.pages.dev/api?username=nakulkumar99&theme=shadow"
     height="150"
     alt="Top Languages"
   />
