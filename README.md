@@ -53,13 +53,18 @@
  
 ###
 
-![Top Languages](https://readme-stats-github.pages.dev/api/top-langs?username=nakulkumar99&theme=shadow)
+<p align="center">
+  <br />
+  <img
+    src="https://readme-stats-github.pages.dev/api/top-langs?username=nakulkumar99&theme=shadow"
+    height="150"
+    alt="Top Languages"
+  />
+</p>
 
 <br clear="both">
 <div align="center">
  <!-- <img src="https://raw.githubusercontent.com/nakulkumar99/nakulkumar99/stats-output/stats.svg" height="150" alt="GitHub stats" /> -->
- <br>
- <br>
 <img src="https://raw.githubusercontent.com/nakulkumar99/nakulkumar99/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=chartreuse-dark&hide_border=false&order=2" height="150" alt="languages graph"  />
   <br>
   <br>
